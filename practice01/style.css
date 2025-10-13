@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(130, 182, 182);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.mountain-img {
+    background-image: url("img/mountain.png");
+    height: 300px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.5s ease;
+}
+
+.header-text {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: rgb(222, 221, 213);
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-text h1 {
+    font-family: "Sansation", sans-serif;
+    font-weight: bold;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.header-text p {
+    font-size: 20px;
+    font-family: "Sansation", sans-serif;
+}
+
+.mountain-img::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        0deg, 
+        transparent, 
+        transparent 30%, 
+        rgba(215, 76, 97, 0.893)
+    );
+    transform: rotate(-45deg);
+    transition: all 0.5s ease;
+    opacity: 0;
+}
+
+.mountain-img:hover::before {
+    opacity: 1;
+    transform: rotate(-45deg) translateY(100%);
+}
+
+.mountain-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0,255,255,0.5);
+}
+
+.students-table-div {
+    text-align: center;
+    display: flex;
+    justify-content: left;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+#students-table {
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 30%;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.movies-list {
+    margin: 50px;
+}
+
+.tasks-list {
+    margin: 50px;
+}
+
+
+.placeholder-img-div {
+    margin: 30px;
+}
+
+.quote {
+    margin-left: 30px;
+    font-family: 'Poiret One', cursive;
+}
+
+.p1, .p2 {
+    display: block;
+    margin-left: 30px;
+}
